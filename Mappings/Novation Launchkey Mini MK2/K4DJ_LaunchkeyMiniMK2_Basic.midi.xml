@@ -7,7 +7,7 @@
     </info>
     <controller id="Launchkey Mini MK2">
         <scriptfiles>
-            <file filename="Launchkey_Mini_MK2.js" functionprefix="LaunchkeyMini"/>
+            <file filename="K4DJ_LaunchkeyMiniMK2.js" functionprefix="LaunchkeyMini"/>
         </scriptfiles>
         <controls>
             <!--
